@@ -1,5 +1,4 @@
 name: Build Switch NRO
-
 on: [push]
 
 jobs:
@@ -12,10 +11,17 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Build NRO
+        env:
+          DEVKITPRO: /opt/devkitpro
+          DEVKITA64: /opt/devkitpro/devkitA64
+          DEVKITPPC: /opt/devkitpro/devkitPPC
+          PORTLIBS: /opt/devkitpro/portlibs/switch
+          LIBNX: /opt/devkitpro/libnx
         run: make
 
       - name: Upload NRO
         uses: actions/upload-artifact@v4
         with:
-          name: hasil-homebrew-nro
+          name: wirabot
           path: "*.nro"
+          
