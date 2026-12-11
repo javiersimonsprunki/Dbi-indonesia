@@ -19,6 +19,7 @@ INCLUDES	:=	include
 APP_TITLE	:=	DBI Indonesia
 APP_AUTHOR	:=	javiersimonoprunli
 APP_VERSION	:=	1.0.0
+NO_ICON		:=	1
 
 #---------------------------------------------------------------------------------
 ARCH	:=	-march=armv8-a+crc+crypto -mtune=cortex-a57 -mtp=soft -fPIE
